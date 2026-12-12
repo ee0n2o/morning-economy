@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="매일 아침 국내외 경제 뉴스를 AI가 분석해 전하는 모닝이코노미 브리핑">
+  <title>모닝이코노미 | 오늘의 경제 브리핑</title>
+  <link rel="stylesheet" href="public/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./">MORNING<span>·</span>ECONOMY</a>
+  <div class="topmeta"><span class="live-dot"></span><span id="updated-label">브리핑을 불러오는 중</span></div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div><div class="eyebrow">YOUR DAILY MARKET INTELLIGENCE</div>
+      <h1>오늘의 경제 브리핑<span>.</span></h1>
+      <p>뉴스를 넘어, 시장의 흐름과 의미까지 읽습니다.</p></div>
+    <div class="datebox"><span>오늘의 브리핑</span><strong id="brief-date">—</strong></div>
+  </section>
+  <div id="error" class="error hidden"></div>
+  <section class="summary-grid">
+    <article class="card lead-card">
+      <div class="section-kicker">THE BIG PICTURE</div><h2>오늘의 핵심 흐름</h2>
+      <p id="executive-summary" class="executive">최신 브리핑을 불러오고 있습니다.</p>
+      <div id="key-themes" class="theme-list"></div>
+    </article>
+    <aside class="card sentiment-card">
+      <div class="section-kicker">MARKET PULSE</div><h2>시장 한눈에 보기</h2>
+      <div id="market-pulse" class="pulse-list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+      <p class="disclaimer">시장 수치가 제공되지 않은 경우 추정값을 표시하지 않습니다.</p>
+    </aside>
+  </section>
+  <section class="section">
+    <div class="section-head"><div><div class="section-kicker">TOP STORIES</div><h2>오늘의 핵심 뉴스 5</h2></div><span id="story-count" class="muted">AI 선정</span></div>
+    <div id="top-stories" class="story-grid"><div class="empty">뉴스를 분석하고 있습니다.</div></div>
+  </section>
+  <section class="section">
+    <div class="section-head"><div><div class="section-kicker">MARKET IMPACT</div><h2>시장에 미치는 영향</h2></div></div>
+    <div id="market-impact" class="impact-grid"></div>
+  </section>
+  <section class="section">
+    <div class="section-head"><div><div class="section-kicker">MORE NEWS</div><h2>함께 읽을 뉴스</h2></div>
+      <div class="filters" id="filters"><button class="filter active" data-filter="전체">전체</button><button class="filter" data-filter="국내">국내</button><button class="filter" data-filter="글로벌">글로벌</button><button class="filter" data-filter="금융">금융</button><button class="filter" data-filter="산업">산업</button></div>
+    </div>
+    <div id="more-news" class="more-list"></div>
+  </section>
+  <footer><span>Morning Economy</span><span>정보 제공 목적의 뉴스 브리핑이며 투자 권유가 아닙니다.</span><span id="source-note">기사 출처와 원문은 각 링크에서 확인하세요.</span></footer>
+</main>
+<script src="public/app.js" defer></script>
+</body>
+</html>

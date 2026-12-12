@@ -1,0 +1,16 @@
+{
+  "name": "morning-economy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated Korean daily economic news briefing",
+  "scripts": {
+    "brief": "node scripts/generate-brief.js",
+    "check": "node --check scripts/generate-brief.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "rss-parser": "^3.13.0"
+  }
+}
+```
